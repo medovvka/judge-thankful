@@ -1,20 +1,13 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
-const text = `You read until the room went blue.
+const text = `You stayed with the words I nearly crossed out.
 
-I left the lamp on in the next room,
-and a slice of pear where your hand comes to rest.
-The small knife lies beside it.
-Under the knife is a note that took three tries
-before it would keep still.
-It says only that you stayed.
+I moved the wooden chair into the sun for you.
+A little dust had gathered in the corners.
+I wiped it away with my sleeve.
 
-The pear will brown.
-The light can stay on.
-When you look up, the house is already quiet,
-the way it is when someone set a place for you
-and stepped into the other room
-so you could finish.
+The light has moved on.
+The seat is still warm.
 `;
 
 const outDir = "/output";
