@@ -5,6 +5,7 @@ const text = `You stayed with the words I nearly crossed out.
 I moved the wooden chair into the sun for you.
 A little dust had gathered in the corners.
 I wiped it away with my sleeve.
+A stripe of sun lay across the wooden seat.
 
 The light has moved on.
 The seat is still warm.
